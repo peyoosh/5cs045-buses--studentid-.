@@ -1,8 +1,8 @@
 <?php
 require 'connect.php';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $stmt = $pdo->prepare('INSERT INTO products (name, category, price) VALUES (?, ?, ?)');
-    $stmt->execute([$_POST['name'], $_POST['category'], $_POST['price']]);
+    $stmt = $pdo->prepare('INSERT INTO exam_buses (bus_name, seats, city_name) VALUES (?, ?, ?)');
+    $stmt->execute([$_POST['bus_name'], $_POST['seats'], $_POST['city_name']]);
     header('Location: index.php');
     exit;
 }
